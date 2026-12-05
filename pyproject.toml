@@ -15,7 +15,7 @@ keywords = [
     "packet-buffer", "dos-protection", "firewall", "syslog", "xml-api",
     "network-diagnostics", "incident-response", "docker-compose",
 ]
-dependencies = ["cryptography>=50.0.1,<51"]
+dependencies = ["cryptography>=50.0.1,<52"]
 
 [project.urls]
 Homepage = "https://github.com/tbortolossi/panos-pbp-monitoring"
